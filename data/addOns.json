@@ -1,0 +1,23 @@
+{
+  "pizza": [
+    { "name": "tandoori", "cost": 20 },
+    { "name": "creamy", "cost": 20 },
+    { "name": "spicy", "cost": 20 },
+    { "name": "cheesy", "cost": 20 },
+    { "name": "oregano", "cost": 2 },
+    { "name": "chilli flakes", "cost": 2 },
+    { "name": "ketchup", "cost": 2 }
+  ],
+  "burger": [
+    { "name": "spicy", "cost": 10 },
+    { "name": "oregano", "cost": 2 },
+    { "name": "chilli flakes", "cost": 2 },
+    { "name": "ketchup", "cost": 2 }
+  ],
+  "sandwich": [
+    { "name": "spicy", "cost": 10 },
+    { "name": "oregano", "cost": 2 },
+    { "name": "chilli flakes", "cost": 2 },
+    { "name": "ketchup", "cost": 2 }
+  ]
+}

@@ -1,0 +1,213 @@
+[
+  {
+    "id": 1,
+    "item": "Mix Veg Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 80 },
+      { "size": "full", "cost": 140 }
+    ],
+    "image": "/veg-pizza.jpg",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "item": "Onion Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 80 },
+      { "size": "full", "cost": 140 }
+    ],
+    "image": "/cheese-pizza.jpg",
+    "featured": false
+  },
+  {
+    "id": 3,
+    "item": "Capsicum Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 80 },
+      { "size": "full", "cost": 140 }
+    ],
+    "image": "/veg-pizza.jpg",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "item": "Tomato Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 80 },
+      { "size": "full", "cost": 140 }
+    ],
+    "image": "/veg-pizza.jpg",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "item": "Only Cheese Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 80 },
+      { "size": "full", "cost": 140 }
+    ],
+    "image": "/cheese-pizza.jpg",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "item": "Sweetcorn Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 90 },
+      { "size": "full", "cost": 160 }
+    ],
+    "image": "/cheese-pizza.jpg",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "item": "Paneer Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 90 },
+      { "size": "full", "cost": 160 }
+    ],
+    "image": "/cheese-pizza.jpg",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "item": "Mushroom Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 90 },
+      { "size": "full", "cost": 160 }
+    ],
+    "image": "/veg-pizza.jpg",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "item": "Special Mix Veg Pizza",
+    "category": "pizza",
+    "variants": [
+      { "size": "half", "cost": 120 },
+      { "size": "full", "cost": 220 }
+    ],
+    "image": "/veg-pizza.jpg",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "item": "Veg Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 35 }],
+    "image": "/veg-burger.jpg",
+    "featured": true
+  },
+  {
+    "id": 11,
+    "item": "Paneer Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 40 }],
+    "image": "/veg-burger.jpg",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "item": "Cheese Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 50 }],
+    "image": "/cheese-burger.jpg",
+    "featured": true
+  },
+  {
+    "id": 13,
+    "item": "Paneer Cheese Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 60 }],
+    "image": "/cheese-burger.jpg",
+    "featured": false
+  },
+  {
+    "id": 14,
+    "item": "Double Tikki Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 50 }],
+    "image": "/veg-burger.jpg",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "item": "Double Tikki Paneer Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 60 }],
+    "image": "/veg-burger.jpg",
+    "featured": false
+  },
+  {
+    "id": 16,
+    "item": "Double Tikki Cheese Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 70 }],
+    "image": "/cheese-burger.jpg",
+    "featured": false
+  },
+  {
+    "id": 17,
+    "item": "Double Cheese Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 70 }],
+    "image": "/cheese-burger.jpg",
+    "featured": false
+  },
+  {
+    "id": 18,
+    "item": "Double Cheese Paneer Burger",
+    "category": "burger",
+    "variants": [{ "size": "single", "cost": 80 }],
+    "image": "/cheese-burger.jpg",
+    "featured": false
+  },
+  {
+    "id": 19,
+    "item": "Veg Sandwich",
+    "category": "sandwich",
+    "variants": [{ "size": "single", "cost": 30 }],
+    "image": "/veg-sandwich.jpg",
+    "featured": true
+  },
+  {
+    "id": 20,
+    "item": "Paneer Sandwich",
+    "category": "sandwich",
+    "variants": [{ "size": "single", "cost": 40 }],
+    "image": "/veg-sandwich.jpg",
+    "featured": false
+  },
+  {
+    "id": 21,
+    "item": "Cheese Sandwich",
+    "category": "sandwich",
+    "variants": [{ "size": "single", "cost": 50 }],
+    "image": "/cheese-sandwich.jpg",
+    "featured": true
+  },
+  {
+    "id": 22,
+    "item": "Paneer Cheese Sandwich",
+    "category": "sandwich",
+    "variants": [{ "size": "single", "cost": 60 }],
+    "image": "/cheese-sandwich.jpg",
+    "featured": false
+  },
+  {
+    "id": 23,
+    "item": "Double Cheese Sandwich",
+    "category": "sandwich",
+    "variants": [{ "size": "single", "cost": 70 }],
+    "image": "/cheese-sandwich.jpg",
+    "featured": false
+  }
+]
